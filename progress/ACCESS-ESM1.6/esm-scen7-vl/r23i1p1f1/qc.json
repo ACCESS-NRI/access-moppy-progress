@@ -3,23 +3,23 @@
   "model": "ACCESS-ESM1.6",
   "experiment_id": "esm-scen7-vl",
   "variant_label": "r23i1p1f1",
-  "checked_at": "2026-11-20T21:58:17+00:00",
+  "checked_at": "2026-12-01T04:52:04+00:00",
   "checked_by": "sync_reports.py",
-  "source_report": "moppy_batch_report_20261119T233512Z.json",
+  "source_report": "moppy_batch_report_20261130T152217Z.json",
   "variables": {
-    "atmos.va.tpt-p3-hxy-air.6hr.glb": {
+    "atmos.cl.tavg-al-hxy-u.mon.glb": {
       "range": {
         "allowed": [
-          -150.0,
-          150.0
+          0.0,
+          100.0
         ],
         "check_id": "cmip7_ranges",
         "observed": [
-          -88.98870849609375,
-          94.62047576904297
+          0.0,
+          99.9975814819336
         ],
         "result": "pass",
-        "units": "m s-1"
+        "units": "%"
       },
       "repack": {
         "result": "pass",
@@ -33,9 +33,228 @@
           "wcrp_cmip7:1.0"
         ],
         "cv_version": "2.3.4",
-        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/atmos_va_tpt-p3-hxy-air_6hr_glb/compliance_va_tpt-p3-hxy-air_6hr_glb_g110_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_203701010600-203801010000.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/atmos_cl_tavg-al-hxy-u_mon_glb/compliance_cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
         "backfilled": false,
-        "checked_at": "2026-11-19T23:28:48+00:00"
+        "checked_at": "2026-11-30T15:05:08+00:00"
+      }
+    },
+    "atmos.cli.tavg-al-hxy-u.mon.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          0.02
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.0,
+          4.917871774523519e-05
+        ],
+        "result": "pass",
+        "units": "kg kg-1"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/atmos_cli_tavg-al-hxy-u_mon_glb/compliance_cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:05:09+00:00"
+      }
+    },
+    "atmos.clw.tavg-al-hxy-u.mon.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          0.02
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.0,
+          6.494361150544137e-05
+        ],
+        "result": "pass",
+        "units": "kg kg-1"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/atmos_clw_tavg-al-hxy-u_mon_glb/compliance_clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:05:10+00:00"
+      }
+    },
+    "land.tsl.tavg-sl-hxy-lnd.mon.glb": {
+      "range": {
+        "allowed": [
+          150.0,
+          350.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          216.86305236816406,
+          322.3667297363281
+        ],
+        "result": "pass",
+        "units": "K"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/land_tsl_tavg-sl-hxy-lnd_mon_glb/compliance_tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:04:30+00:00"
+      }
+    },
+    "landIce.mrfso.tavg-u-hxy-lnd.mon.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          10000.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.0,
+          1737.9158935546875
+        ],
+        "result": "pass",
+        "units": "kg m-2"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/compliance_mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:09:18+00:00"
+      }
+    },
+    "land.mrso.tavg-u-hxy-lnd.mon.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          10000.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          260.19659423828125,
+          2168.0390625
+        ],
+        "result": "pass",
+        "units": "kg m-2"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/land_mrso_tavg-u-hxy-lnd_mon_glb/compliance_mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:09:10+00:00"
+      }
+    },
+    "land.mrsofc.ti-u-hxy-lnd.fx.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          10000.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.0,
+          1766.021525742412
+        ],
+        "result": "pass",
+        "units": "kg m-2"
+      },
+      "repack": {
+        "message": "cmip7repack left mrsofc uncompressed (chunking contiguous, filters {'zlib': False, 'szip': False, 'zstd': False, 'bzip2': False, 'blosc': False, 'shuffle': False, 'complevel': 0, 'fletcher32': False})",
+        "result": "warn",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/land_mrsofc_ti-u-hxy-lnd_fx_glb/compliance_mrsofc_ti-u-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:09:14+00:00"
+      }
+    },
+    "land.slthick.ti-sl-hxy-lnd.fx.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          100.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.02199999988079071,
+          2.871999979019165
+        ],
+        "result": "pass",
+        "units": "m"
+      },
+      "repack": {
+        "message": "cmip7repack left slthick uncompressed (chunking contiguous, filters {'zlib': False, 'szip': False, 'zstd': False, 'bzip2': False, 'blosc': False, 'shuffle': False, 'complevel': 0, 'fletcher32': False})",
+        "result": "warn",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.3.4",
+        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r23i1p1f1-43dc74e0/logs/land_slthick_ti-sl-hxy-lnd_fx_glb/compliance_slthick_ti-sl-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r23i1p1f1.json",
+        "backfilled": false,
+        "checked_at": "2026-11-30T15:14:55+00:00"
       }
     }
   }

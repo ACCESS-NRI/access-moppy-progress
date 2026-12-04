@@ -3,9 +3,9 @@
   "model": "ACCESS-ESM1.6",
   "experiment_id": "esm-scen7-vl",
   "variant_label": "r4i1p1f1",
-  "checked_at": "2026-12-01T04:52:04+00:00",
+  "checked_at": "2026-12-04T22:10:11+00:00",
   "checked_by": "sync_reports.py",
-  "source_report": "moppy_batch_report_20261130T151942Z.json",
+  "source_report": "moppy_batch_report_20261204T061335Z.json",
   "variables": {
     "atmos.cl.tavg-al-hxy-u.mon.glb": {
       "range": {
@@ -140,7 +140,7 @@
         "check_id": "cmip7_ranges",
         "observed": [
           0.0,
-          1734.58984375
+          1724.2326196656525
         ],
         "result": "pass",
         "units": "kg m-2"
@@ -156,10 +156,10 @@
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ],
-        "cv_version": "2.3.4",
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/compliance_mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1_202201-202912.json",
+        "cv_version": "2.5.10",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/compliance_mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1_202201-202912.json",
         "backfilled": false,
-        "checked_at": "2026-11-30T15:06:54+00:00"
+        "checked_at": "2026-12-04T05:55:18+00:00"
       }
     },
     "land.mrso.tavg-u-hxy-lnd.mon.glb": {
@@ -255,6 +255,99 @@
         "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/land_slthick_ti-sl-hxy-lnd_fx_glb/compliance_slthick_ti-sl-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1.json",
         "backfilled": false,
         "checked_at": "2026-11-30T15:11:33+00:00"
+      }
+    },
+    "landIce.snc.tavg-u-hxy-lnd.mon.glb": {
+      "range": {
+        "allowed": [
+          0.0,
+          100.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          0.0,
+          100.0
+        ],
+        "result": "pass",
+        "units": "%"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.5.10",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/landIce_snc_tavg-u-hxy-lnd_mon_glb/compliance_snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-12-04T05:55:41+00:00"
+      }
+    },
+    "seaIce.siu.tavg-u-hxy-si.mon.glb": {
+      "range": {
+        "allowed": [
+          -150.0,
+          150.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          -1.5631757974624634,
+          1.1774204969406128
+        ],
+        "result": "pass",
+        "units": "m s-1"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.5.10",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/seaIce_siu_tavg-u-hxy-si_mon_glb/compliance_siu_tavg-u-hxy-si_mon_glb_g116_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-12-04T06:03:05+00:00"
+      }
+    },
+    "seaIce.siv.tavg-u-hxy-si.mon.glb": {
+      "range": {
+        "allowed": [
+          -150.0,
+          150.0
+        ],
+        "check_id": "cmip7_ranges",
+        "observed": [
+          -1.5851798057556152,
+          1.22337007522583
+        ],
+        "result": "pass",
+        "units": "m s-1"
+      },
+      "repack": {
+        "result": "pass",
+        "tool": "cmip7repack"
+      },
+      "wcrp": {
+        "check_id": "wcrp",
+        "result": "pass",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ],
+        "cv_version": "2.5.10",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/esm-scen7-vl/esm-scen7-vl-esm-scen7-vl-1.0-r4i1p1f1-2579d009/logs/seaIce_siv_tavg-u-hxy-si_mon_glb/compliance_siv_tavg-u-hxy-si_mon_glb_g116_ACCESS-ESM1-6_esm-scen7-vl_r4i1p1f1_202201-202912.json",
+        "backfilled": false,
+        "checked_at": "2026-12-04T06:02:57+00:00"
       }
     }
   }

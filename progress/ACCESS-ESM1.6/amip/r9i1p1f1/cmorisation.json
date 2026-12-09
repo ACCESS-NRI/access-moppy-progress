@@ -1,67 +1,50 @@
 {
   "all_tasks_terminal": true,
-  "completed_at": "2026-12-07T05:54:31+00:00",
-  "config_path": "/scratch/p73/rb5533/amip/amip-amip-1.0-r9i1p1f1-f454c80c/batch_config_regen_moppy194_clw_cli.yml",
-  "created_at": "2026-12-07T05:54:31+00:00",
-  "db_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/cmor_tasks.db",
+  "completed_at": "2026-11-03T05:52:34+00:00",
+  "config_path": "/scratch/p73/rb5533/amip/amip-amip-1.0-r9i1p1f1-f454c80c/batch_config_rerun6_moppy190.yml",
+  "created_at": "2026-11-03T05:52:34+00:00",
+  "db_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/cmor_tasks.db",
   "experiment_id": "amip",
-  "failures": [
-    {
-      "error_message": "monitor terminated (sig=15); job 186190704.gadi-pbs outcome unknown",
-      "experiment_id": "amip",
-      "pbs_job_id": "186190704.gadi-pbs",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_cli_tavg-al-hxy-u_mon_glb/cmor_atmos_cli_tavg-al-hxy-u_mon_glb.err",
-      "stderr_tail": null,
-      "variable": "atmos.cli.tavg-al-hxy-u.mon.glb"
-    },
-    {
-      "error_message": "monitor terminated (sig=15); job 186190705.gadi-pbs outcome unknown",
-      "experiment_id": "amip",
-      "pbs_job_id": "186190705.gadi-pbs",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_clw_tavg-al-hxy-u_mon_glb/cmor_atmos_clw_tavg-al-hxy-u_mon_glb.err",
-      "stderr_tail": null,
-      "variable": "atmos.clw.tavg-al-hxy-u.mon.glb"
-    }
-  ],
+  "failures": [],
   "monitor": {
-    "pbs_job_id": "186182371.gadi-pbs",
-    "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/moppy_monitor.err",
-    "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/moppy_monitor.out",
-    "submitted_at": "2026-12-07T13:10:45"
+    "pbs_job_id": "183010633.gadi-pbs",
+    "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/moppy_monitor.err",
+    "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/moppy_monitor.out",
+    "submitted_at": "2026-11-03T16:03:02"
   },
-  "output_folder": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c",
+  "output_folder": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c",
   "schema_version": "access-moppy.batch-report.v2",
-  "script_dir": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c",
+  "script_dir": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c",
   "source_id": "ACCESS-ESM1-6",
-  "status": "failed",
-  "success": false,
+  "status": "completed",
+  "success": true,
   "summary": {
-    "completed": 10,
-    "failed": 2,
+    "completed": 6,
+    "failed": 0,
     "pending": 0,
     "retrying": 0,
     "running": 0,
-    "total": 12
+    "total": 6
   },
   "tasks": [
     {
       "compliance": {
         "backfilled": false,
-        "checked_at": "2026-11-30T14:56:08+00:00",
+        "checked_at": "2026-11-03T05:38:47+00:00",
         "cv_version": "2.3.4",
         "environment_warning": false,
         "error": null,
         "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
         "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/atmos_cl_tavg-al-hxy-u_mon_glb/compliance_cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/atmos_rluscs_tavg-u-hxy-u_mon_glb/compliance_rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
         "suites": [
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ]
       },
-      "duration_seconds": 145.0,
-      "end_time": "2026-11-30 14:57:39",
+      "duration_seconds": 503.0,
+      "end_time": "2026-11-03 05:44:20",
       "error_message": null,
       "experiment_id": "amip",
       "id": 1,
@@ -69,64 +52,64 @@
         "file_count": 6,
         "files": [
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "26.0 MiB",
-            "size_bytes": 27214705
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "875.8 KiB",
+            "size_bytes": 896822
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "258.5 MiB",
-            "size_bytes": 271012932
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "8.2 MiB",
+            "size_bytes": 8579695
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "259.4 MiB",
-            "size_bytes": 272009981
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "8.2 MiB",
+            "size_bytes": 8564187
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "259.6 MiB",
-            "size_bytes": 272227269
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "8.2 MiB",
+            "size_bytes": 8568148
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "260.0 MiB",
-            "size_bytes": 272617752
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "8.2 MiB",
+            "size_bytes": 8581498
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cl/tavg-al-hxy-u/g115/v20261201/cl_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "52.1 MiB",
-            "size_bytes": 54636831
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/rluscs/tavg-u-hxy-u/g115/v20261103/rluscs_tavg-u-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "1.7 MiB",
+            "size_bytes": 1749149
           }
         ],
         "gates": {
           "range": {
             "allowed": [
-              0.0,
-              100.0
+              -100.0,
+              1500.0
             ],
             "check_id": "cmip7_ranges",
             "observed": [
-              0.0,
-              99.98795318603516
+              86.7364273071289,
+              591.0457763671875
             ],
             "result": "pass",
-            "units": "%"
+            "units": "W m-2"
           },
           "repack": {
             "result": "pass",
             "tool": "cmip7repack"
           }
         },
-        "total_bytes": 1169719470,
-        "total_size": "1.1 GiB"
+        "total_bytes": 36939499,
+        "total_size": "35.2 MiB"
       },
       "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0341:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0341/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0341:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0697:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0697/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0697:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
         "exit_status": 0,
-        "job_id": "185619621.gadi-pbs",
+        "job_id": "183011016.gadi-pbs",
         "job_state": "F",
         "pbs_server": "gadi-pbs-01",
         "pbs_version": "2024.1.2.20241017100211",
@@ -136,383 +119,341 @@
         "raw_qstat": {
           "Exit_status": 0,
           "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
+          "Resource_List.mem": "274877906944b",
           "Resource_List.mpiprocs": 28,
           "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0341:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:53:32 2026",
-          "etime": "Tue Dec  1 01:53:32 2026",
-          "exec_host": "gadi-cpu-bdw-0341/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0341:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185619621.gadi-pbs",
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0697:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:04:59 2026",
+          "etime": "Tue Nov  3 16:04:59 2026",
+          "exec_host": "gadi-cpu-bdw-0697/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0697:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011016.gadi-pbs",
           "job_state": "F",
-          "mtime": "Tue Dec  1 01:57:52 2026",
+          "mtime": "Tue Nov  3 16:44:33 2026",
           "pbs_server": "gadi-pbs-01",
           "pbs_version": "2024.1.2.20241017100211",
           "project": "tm70",
           "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:53:32 2026",
+          "qtime": "Tue Nov  3 16:04:59 2026",
           "queue": "normalbw-exec",
-          "resources_used.cpupercent": 489,
-          "resources_used.cput": "00:14:10",
-          "resources_used.mem": "11893388kb",
+          "resources_used.cpupercent": 294,
+          "resources_used.cput": "00:18:56",
+          "resources_used.mem": "7112068kb",
           "resources_used.ncpus": 28,
-          "resources_used.vmem": "11893388kb",
-          "resources_used.walltime": "00:03:07",
+          "resources_used.vmem": "7112068kb",
+          "resources_used.walltime": "00:08:50",
           "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:54:35 2026"
+          "stime": "Tue Nov  3 16:35:34 2026"
         },
         "resources_requested": {
           "jobfs": "107374182400b",
-          "mem": "137438953472b",
+          "mem": "274877906944b",
           "mpiprocs": 28,
           "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
         },
         "resources_used": {
-          "cpupercent": 489,
-          "cput": "00:14:10",
-          "mem": "11893388kb",
+          "cpupercent": 294,
+          "cput": "00:18:56",
+          "mem": "7112068kb",
           "ncpus": 28,
-          "vmem": "11893388kb",
-          "walltime": "00:03:07"
+          "vmem": "7112068kb",
+          "walltime": "00:08:50"
         },
         "scheduler": "pbs",
         "timestamps": {
-          "created_at": "Tue Dec  1 01:53:32 2026",
-          "eligible_at": "Tue Dec  1 01:53:32 2026",
-          "modified_at": "Tue Dec  1 01:57:52 2026",
-          "queued_at": "Tue Dec  1 01:53:32 2026",
-          "started_at": "Tue Dec  1 01:54:35 2026"
+          "created_at": "Tue Nov  3 16:04:59 2026",
+          "eligible_at": "Tue Nov  3 16:04:59 2026",
+          "modified_at": "Tue Nov  3 16:44:33 2026",
+          "queued_at": "Tue Nov  3 16:04:59 2026",
+          "started_at": "Tue Nov  3 16:35:34 2026"
         }
       },
-      "pbs_job_id": "185619621.gadi-pbs",
-      "start_time": "2026-11-30 14:55:14",
+      "pbs_job_id": "183011016.gadi-pbs",
+      "start_time": "2026-11-03 05:35:57",
       "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_cl_tavg-al-hxy-u_mon_glb/cmor_atmos_cl_tavg-al-hxy-u_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_cl_tavg-al-hxy-u_mon_glb/cmor_atmos_cl_tavg-al-hxy-u_mon_glb.out",
-      "variable": "atmos.cl.tavg-al-hxy-u.mon.glb",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_rluscs_tavg-u-hxy-u_mon_glb/cmor_atmos_rluscs_tavg-u-hxy-u_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_rluscs_tavg-u-hxy-u_mon_glb/cmor_atmos_rluscs_tavg-u-hxy-u_mon_glb.out",
+      "variable": "atmos.rluscs.tavg-u-hxy-u.mon.glb",
       "worker_memory": {
-        "memory_limit_per_worker": "4.02GB",
-        "n_workers": 28,
+        "memory_limit_per_worker": "12.56GB",
+        "n_workers": 18,
         "peak_rss_mb": {
-          "tcp://127.0.0.1:32885": 445.2578125,
-          "tcp://127.0.0.1:33695": 771.38671875,
-          "tcp://127.0.0.1:34105": 362.265625,
-          "tcp://127.0.0.1:34475": 362.0234375,
-          "tcp://127.0.0.1:34607": 362.265625,
-          "tcp://127.0.0.1:35037": 362.6484375,
-          "tcp://127.0.0.1:35547": 769.65234375,
-          "tcp://127.0.0.1:36903": 362.2734375,
-          "tcp://127.0.0.1:37133": 707.640625,
-          "tcp://127.0.0.1:37255": 362.265625,
-          "tcp://127.0.0.1:37295": 362.6484375,
-          "tcp://127.0.0.1:37467": 362.0234375,
-          "tcp://127.0.0.1:38205": 361.8203125,
-          "tcp://127.0.0.1:38311": 362.265625,
-          "tcp://127.0.0.1:38945": 362.265625,
-          "tcp://127.0.0.1:39427": 362.6484375,
-          "tcp://127.0.0.1:39697": 361.8203125,
-          "tcp://127.0.0.1:39821": 362.265625,
-          "tcp://127.0.0.1:42919": 784.83203125,
-          "tcp://127.0.0.1:43259": 362.0234375,
-          "tcp://127.0.0.1:43853": 362.6484375,
-          "tcp://127.0.0.1:44623": 769.9765625,
-          "tcp://127.0.0.1:44649": 361.8203125,
-          "tcp://127.0.0.1:44861": 362.265625,
-          "tcp://127.0.0.1:45351": 729.84375,
-          "tcp://127.0.0.1:45655": 771.81640625,
-          "tcp://127.0.0.1:46477": 701.7109375,
-          "tcp://127.0.0.1:46623": 768.9375
+          "tcp://127.0.0.1:33377": 533.671875,
+          "tcp://127.0.0.1:34087": 383.66796875,
+          "tcp://127.0.0.1:34255": 534.171875,
+          "tcp://127.0.0.1:35111": 536.12109375,
+          "tcp://127.0.0.1:35223": 534.1328125,
+          "tcp://127.0.0.1:36025": 405.09765625,
+          "tcp://127.0.0.1:36623": 536.10546875,
+          "tcp://127.0.0.1:36845": 537.484375,
+          "tcp://127.0.0.1:37263": 535.609375,
+          "tcp://127.0.0.1:38191": 533.38671875,
+          "tcp://127.0.0.1:38907": 401.75,
+          "tcp://127.0.0.1:39101": 395.296875,
+          "tcp://127.0.0.1:39469": 522.44921875,
+          "tcp://127.0.0.1:42043": 539.9609375,
+          "tcp://127.0.0.1:43115": 396.4921875,
+          "tcp://127.0.0.1:45597": 525.828125,
+          "tcp://127.0.0.1:45953": 535.55859375,
+          "tcp://127.0.0.1:45983": 543.3046875
         }
       }
     },
     {
       "compliance": {
         "backfilled": false,
-        "checked_at": "2026-11-30T14:56:11+00:00",
+        "checked_at": "2026-11-03T05:38:49+00:00",
         "cv_version": "2.3.4",
         "environment_warning": false,
         "error": null,
         "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
         "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/atmos_cli_tavg-al-hxy-u_mon_glb/compliance_cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_lai_tavg-u-hxy-lnd_mon_glb/compliance_lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
         "suites": [
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ]
       },
-      "duration_seconds": null,
-      "end_time": "2026-12-07 05:54:30",
-      "error_message": "monitor terminated (sig=15); job 186190704.gadi-pbs outcome unknown",
+      "duration_seconds": 438.0,
+      "end_time": "2026-11-03 05:43:17",
+      "error_message": null,
       "experiment_id": "amip",
       "id": 2,
       "output_summary": {
         "file_count": 6,
         "files": [
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "23.4 MiB",
-            "size_bytes": 24524627
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "365.8 KiB",
+            "size_bytes": 374573
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "232.6 MiB",
-            "size_bytes": 243942310
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "3.2 MiB",
+            "size_bytes": 3348602
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "233.1 MiB",
-            "size_bytes": 244407929
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "3.2 MiB",
+            "size_bytes": 3351035
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "232.7 MiB",
-            "size_bytes": 244012826
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "3.2 MiB",
+            "size_bytes": 3359479
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "232.7 MiB",
-            "size_bytes": 244007398
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "3.2 MiB",
+            "size_bytes": 3357965
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cli/tavg-al-hxy-u/g115/v20261201/cli_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "46.5 MiB",
-            "size_bytes": 48794683
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/lai/tavg-u-hxy-lnd/g115/v20261103/lai_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "690.0 KiB",
+            "size_bytes": 706533
           }
         ],
         "gates": {
           "range": {
             "allowed": [
               0.0,
-              0.02
+              20.0
             ],
             "check_id": "cmip7_ranges",
             "observed": [
               0.0,
-              3.897599162883125e-05
+              6.8248610496521
             ],
             "result": "pass",
-            "units": "kg kg-1"
+            "units": "1"
           },
           "repack": {
             "result": "pass",
             "tool": "cmip7repack"
           }
         },
-        "total_bytes": 1049689773,
-        "total_size": "1001.1 MiB"
+        "total_bytes": 14498187,
+        "total_size": "13.8 MiB"
       },
-      "pbs": null,
-      "pbs_job_id": "186190704.gadi-pbs",
-      "start_time": null,
-      "status": "failed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_cli_tavg-al-hxy-u_mon_glb/cmor_atmos_cli_tavg-al-hxy-u_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_cli_tavg-al-hxy-u_mon_glb/cmor_atmos_cli_tavg-al-hxy-u_mon_glb.out",
-      "variable": "atmos.cli.tavg-al-hxy-u.mon.glb",
+      "pbs": {
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0726:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0726/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0726:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+        "exit_status": 0,
+        "job_id": "183011021.gadi-pbs",
+        "job_state": "F",
+        "pbs_server": "gadi-pbs-01",
+        "pbs_version": "2024.1.2.20241017100211",
+        "project": "tm70",
+        "qstat_format": "json",
+        "queue": "normalbw-exec",
+        "raw_qstat": {
+          "Exit_status": 0,
+          "Resource_List.jobfs": "107374182400b",
+          "Resource_List.mem": "274877906944b",
+          "Resource_List.mpiprocs": 28,
+          "Resource_List.ncpus": 28,
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0726:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:05:00 2026",
+          "etime": "Tue Nov  3 16:05:00 2026",
+          "exec_host": "gadi-cpu-bdw-0726/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0726:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011021.gadi-pbs",
+          "job_state": "F",
+          "mtime": "Tue Nov  3 16:43:30 2026",
+          "pbs_server": "gadi-pbs-01",
+          "pbs_version": "2024.1.2.20241017100211",
+          "project": "tm70",
+          "qstat_format": "json",
+          "qtime": "Tue Nov  3 16:05:00 2026",
+          "queue": "normalbw-exec",
+          "resources_used.cpupercent": 662,
+          "resources_used.cput": "00:24:25",
+          "resources_used.mem": "10529824kb",
+          "resources_used.ncpus": 28,
+          "resources_used.vmem": "10529824kb",
+          "resources_used.walltime": "00:07:44",
+          "scheduler": "pbs",
+          "stime": "Tue Nov  3 16:35:36 2026"
+        },
+        "resources_requested": {
+          "jobfs": "107374182400b",
+          "mem": "274877906944b",
+          "mpiprocs": 28,
+          "ncpus": 28,
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
+        },
+        "resources_used": {
+          "cpupercent": 662,
+          "cput": "00:24:25",
+          "mem": "10529824kb",
+          "ncpus": 28,
+          "vmem": "10529824kb",
+          "walltime": "00:07:44"
+        },
+        "scheduler": "pbs",
+        "timestamps": {
+          "created_at": "Tue Nov  3 16:05:00 2026",
+          "eligible_at": "Tue Nov  3 16:05:00 2026",
+          "modified_at": "Tue Nov  3 16:43:30 2026",
+          "queued_at": "Tue Nov  3 16:05:00 2026",
+          "started_at": "Tue Nov  3 16:35:36 2026"
+        }
+      },
+      "pbs_job_id": "183011021.gadi-pbs",
+      "start_time": "2026-11-03 05:35:59",
+      "status": "completed",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_lai_tavg-u-hxy-lnd_mon_glb/cmor_land_lai_tavg-u-hxy-lnd_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_lai_tavg-u-hxy-lnd_mon_glb/cmor_land_lai_tavg-u-hxy-lnd_mon_glb.out",
+      "variable": "land.lai.tavg-u-hxy-lnd.mon.glb",
       "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
+        "memory_limit_per_worker": "8.07GB",
+        "n_workers": 28,
         "peak_rss_mb": {
-          "tcp://127.0.0.1:32921": 732.125,
-          "tcp://127.0.0.1:33893": 774.61328125,
-          "tcp://127.0.0.1:34799": 739.41796875,
-          "tcp://127.0.0.1:34945": 830.68359375,
-          "tcp://127.0.0.1:37581": 789.40234375,
-          "tcp://127.0.0.1:38869": 826.9140625,
-          "tcp://127.0.0.1:40317": 734.40625,
-          "tcp://127.0.0.1:40785": 783.53125
+          "tcp://127.0.0.1:32959": 742.453125,
+          "tcp://127.0.0.1:33219": 390.94140625,
+          "tcp://127.0.0.1:33473": 425.64453125,
+          "tcp://127.0.0.1:35063": 736.55078125,
+          "tcp://127.0.0.1:35773": 726.33203125,
+          "tcp://127.0.0.1:35937": 386.109375,
+          "tcp://127.0.0.1:36091": 739.48828125,
+          "tcp://127.0.0.1:36329": 740.8046875,
+          "tcp://127.0.0.1:37485": 748.9921875,
+          "tcp://127.0.0.1:38437": 740.94921875,
+          "tcp://127.0.0.1:39381": 743.3125,
+          "tcp://127.0.0.1:39717": 737.453125,
+          "tcp://127.0.0.1:39861": 393.16015625,
+          "tcp://127.0.0.1:39923": 398.26953125,
+          "tcp://127.0.0.1:40423": 741.19921875,
+          "tcp://127.0.0.1:40811": 743.91796875,
+          "tcp://127.0.0.1:41561": 510.875,
+          "tcp://127.0.0.1:41905": 739.55859375,
+          "tcp://127.0.0.1:42951": 390.63671875,
+          "tcp://127.0.0.1:43357": 742.2109375,
+          "tcp://127.0.0.1:43825": 739.9921875,
+          "tcp://127.0.0.1:43873": 743.0,
+          "tcp://127.0.0.1:44645": 743.6796875,
+          "tcp://127.0.0.1:45297": 502.1640625,
+          "tcp://127.0.0.1:45571": 741.4921875,
+          "tcp://127.0.0.1:45607": 408.9375,
+          "tcp://127.0.0.1:45617": 516.14453125,
+          "tcp://127.0.0.1:46523": 387.69921875
         }
       }
     },
     {
       "compliance": {
         "backfilled": false,
-        "checked_at": "2026-11-30T14:56:04+00:00",
+        "checked_at": "2026-11-03T05:38:01+00:00",
         "cv_version": "2.3.4",
         "environment_warning": false,
         "error": null,
         "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
         "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/atmos_clw_tavg-al-hxy-u_mon_glb/compliance_clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_cSoil_tavg-u-hxy-lnd_mon_glb/compliance_cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
         "suites": [
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ]
       },
-      "duration_seconds": null,
-      "end_time": "2026-12-07 05:54:30",
-      "error_message": "monitor terminated (sig=15); job 186190705.gadi-pbs outcome unknown",
+      "duration_seconds": 338.0,
+      "end_time": "2026-11-03 05:41:39",
+      "error_message": null,
       "experiment_id": "amip",
       "id": 3,
       "output_summary": {
         "file_count": 6,
         "files": [
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "18.5 MiB",
-            "size_bytes": 19405339
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "285.7 KiB",
+            "size_bytes": 292602
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "184.5 MiB",
-            "size_bytes": 193466358
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "2.4 MiB",
+            "size_bytes": 2483338
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "184.9 MiB",
-            "size_bytes": 193890423
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "2.4 MiB",
+            "size_bytes": 2486592
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "185.0 MiB",
-            "size_bytes": 193992272
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "2.4 MiB",
+            "size_bytes": 2502043
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "185.6 MiB",
-            "size_bytes": 194642462
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "2.4 MiB",
+            "size_bytes": 2508526
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/clw/tavg-al-hxy-u/g115/v20261201/clw_tavg-al-hxy-u_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "37.3 MiB",
-            "size_bytes": 39123614
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cSoil/tavg-u-hxy-lnd/g115/v20261103/cSoil_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "525.7 KiB",
+            "size_bytes": 538286
           }
         ],
         "gates": {
           "range": {
             "allowed": [
               0.0,
-              0.02
+              1000.0
             ],
             "check_id": "cmip7_ranges",
             "observed": [
               0.0,
-              6.795069930376485e-05
-            ],
-            "result": "pass",
-            "units": "kg kg-1"
-          },
-          "repack": {
-            "result": "pass",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 834520468,
-        "total_size": "795.9 MiB"
-      },
-      "pbs": null,
-      "pbs_job_id": "186190705.gadi-pbs",
-      "start_time": null,
-      "status": "failed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_clw_tavg-al-hxy-u_mon_glb/cmor_atmos_clw_tavg-al-hxy-u_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/atmos_clw_tavg-al-hxy-u_mon_glb/cmor_atmos_clw_tavg-al-hxy-u_mon_glb.out",
-      "variable": "atmos.clw.tavg-al-hxy-u.mon.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:34585": 1082.19140625,
-          "tcp://127.0.0.1:34707": 779.6015625,
-          "tcp://127.0.0.1:34991": 780.9609375,
-          "tcp://127.0.0.1:37167": 826.75390625,
-          "tcp://127.0.0.1:37921": 729.67578125,
-          "tcp://127.0.0.1:39087": 739.1015625,
-          "tcp://127.0.0.1:39751": 801.40234375,
-          "tcp://127.0.0.1:41887": 781.9921875
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-11-30T14:56:03+00:00",
-        "cv_version": "2.3.4",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19790101-19791231.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_mrso_tavg-u-hxy-lnd_day_glb/compliance_mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19790101-19791231.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 100.0,
-      "end_time": "2026-11-30 14:56:56",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 4,
-      "output_summary": {
-        "file_count": 10,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19790101-19791231.nc",
-            "size": "8.0 MiB",
-            "size_bytes": 8386197
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19800101-19841231.nc",
-            "size": "39.9 MiB",
-            "size_bytes": 41786717
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19850101-19891231.nc",
-            "size": "39.9 MiB",
-            "size_bytes": 41841855
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19900101-19941231.nc",
-            "size": "40.0 MiB",
-            "size_bytes": 41975658
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_19950101-19991231.nc",
-            "size": "40.3 MiB",
-            "size_bytes": 42214163
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_20000101-20041231.nc",
-            "size": "40.2 MiB",
-            "size_bytes": 42165625
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_20050101-20091231.nc",
-            "size": "40.4 MiB",
-            "size_bytes": 42311016
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_20100101-20141231.nc",
-            "size": "40.4 MiB",
-            "size_bytes": 42353921
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_20150101-20191231.nc",
-            "size": "40.5 MiB",
-            "size_bytes": 42484443
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/day/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_day_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_20200101-20211231.nc",
-            "size": "16.3 MiB",
-            "size_bytes": 17063530
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              10000.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              281.13592529296875,
-              2171.1484375
+              29.83660125732422
             ],
             "result": "pass",
             "units": "kg m-2"
@@ -522,15 +463,15 @@
             "tool": "cmip7repack"
           }
         },
-        "total_bytes": 362583125,
-        "total_size": "345.8 MiB"
+        "total_bytes": 10811387,
+        "total_size": "10.3 MiB"
       },
       "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0349:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0349/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0349:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0732:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0732/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0732:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
         "exit_status": 0,
-        "job_id": "185619633.gadi-pbs",
+        "job_id": "183011023.gadi-pbs",
         "job_state": "F",
         "pbs_server": "gadi-pbs-01",
         "pbs_version": "2024.1.2.20241017100211",
@@ -540,98 +481,304 @@
         "raw_qstat": {
           "Exit_status": 0,
           "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
+          "Resource_List.mem": "274877906944b",
           "Resource_List.mpiprocs": 28,
           "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0349:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:53:33 2026",
-          "etime": "Tue Dec  1 01:53:33 2026",
-          "exec_host": "gadi-cpu-bdw-0349/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0349:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185619633.gadi-pbs",
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0732:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:05:00 2026",
+          "etime": "Tue Nov  3 16:05:00 2026",
+          "exec_host": "gadi-cpu-bdw-0732/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0732:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011023.gadi-pbs",
           "job_state": "F",
-          "mtime": "Tue Dec  1 01:57:09 2026",
+          "mtime": "Tue Nov  3 16:41:52 2026",
           "pbs_server": "gadi-pbs-01",
           "pbs_version": "2024.1.2.20241017100211",
           "project": "tm70",
           "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:53:33 2026",
+          "qtime": "Tue Nov  3 16:05:00 2026",
           "queue": "normalbw-exec",
-          "resources_used.cpupercent": 301,
-          "resources_used.cput": "00:06:26",
-          "resources_used.mem": "9489520kb",
+          "resources_used.cpupercent": 427,
+          "resources_used.cput": "00:20:43",
+          "resources_used.mem": "12762244kb",
           "resources_used.ncpus": 28,
-          "resources_used.vmem": "9489520kb",
-          "resources_used.walltime": "00:02:24",
+          "resources_used.vmem": "12762244kb",
+          "resources_used.walltime": "00:06:06",
           "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:54:35 2026"
+          "stime": "Tue Nov  3 16:35:36 2026"
         },
         "resources_requested": {
           "jobfs": "107374182400b",
-          "mem": "137438953472b",
+          "mem": "274877906944b",
           "mpiprocs": 28,
           "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
         },
         "resources_used": {
-          "cpupercent": 301,
-          "cput": "00:06:26",
-          "mem": "9489520kb",
+          "cpupercent": 427,
+          "cput": "00:20:43",
+          "mem": "12762244kb",
           "ncpus": 28,
-          "vmem": "9489520kb",
-          "walltime": "00:02:24"
+          "vmem": "12762244kb",
+          "walltime": "00:06:06"
         },
         "scheduler": "pbs",
         "timestamps": {
-          "created_at": "Tue Dec  1 01:53:33 2026",
-          "eligible_at": "Tue Dec  1 01:53:33 2026",
-          "modified_at": "Tue Dec  1 01:57:09 2026",
-          "queued_at": "Tue Dec  1 01:53:33 2026",
-          "started_at": "Tue Dec  1 01:54:35 2026"
+          "created_at": "Tue Nov  3 16:05:00 2026",
+          "eligible_at": "Tue Nov  3 16:05:00 2026",
+          "modified_at": "Tue Nov  3 16:41:52 2026",
+          "queued_at": "Tue Nov  3 16:05:00 2026",
+          "started_at": "Tue Nov  3 16:35:36 2026"
         }
       },
-      "pbs_job_id": "185619633.gadi-pbs",
-      "start_time": "2026-11-30 14:55:16",
+      "pbs_job_id": "183011023.gadi-pbs",
+      "start_time": "2026-11-03 05:36:01",
       "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrso_tavg-u-hxy-lnd_day_glb/cmor_land_mrso_tavg-u-hxy-lnd_day_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrso_tavg-u-hxy-lnd_day_glb/cmor_land_mrso_tavg-u-hxy-lnd_day_glb.out",
-      "variable": "land.mrso.tavg-u-hxy-lnd.day.glb",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_cSoil_tavg-u-hxy-lnd_mon_glb/cmor_land_cSoil_tavg-u-hxy-lnd_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_cSoil_tavg-u-hxy-lnd_mon_glb/cmor_land_cSoil_tavg-u-hxy-lnd_mon_glb.out",
+      "variable": "land.cSoil.tavg-u-hxy-lnd.mon.glb",
       "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
+        "memory_limit_per_worker": "8.07GB",
+        "n_workers": 28,
         "peak_rss_mb": {
-          "tcp://127.0.0.1:36271": 1100.0078125,
-          "tcp://127.0.0.1:37001": 1180.6796875,
-          "tcp://127.0.0.1:37117": 1198.33203125,
-          "tcp://127.0.0.1:38539": 1018.921875,
-          "tcp://127.0.0.1:42633": 1187.62109375,
-          "tcp://127.0.0.1:42921": 1162.50390625,
-          "tcp://127.0.0.1:43725": 1124.546875,
-          "tcp://127.0.0.1:46637": 1200.796875
+          "tcp://127.0.0.1:33445": 757.8671875,
+          "tcp://127.0.0.1:33473": 759.953125,
+          "tcp://127.0.0.1:33719": 741.0703125,
+          "tcp://127.0.0.1:33985": 763.12109375,
+          "tcp://127.0.0.1:34303": 742.5625,
+          "tcp://127.0.0.1:34689": 740.31640625,
+          "tcp://127.0.0.1:35563": 743.6875,
+          "tcp://127.0.0.1:35691": 778.91796875,
+          "tcp://127.0.0.1:35865": 780.62109375,
+          "tcp://127.0.0.1:36777": 744.79296875,
+          "tcp://127.0.0.1:37063": 462.5859375,
+          "tcp://127.0.0.1:37205": 754.703125,
+          "tcp://127.0.0.1:37305": 742.671875,
+          "tcp://127.0.0.1:37353": 740.74609375,
+          "tcp://127.0.0.1:37385": 555.82421875,
+          "tcp://127.0.0.1:37463": 465.8203125,
+          "tcp://127.0.0.1:37609": 746.3828125,
+          "tcp://127.0.0.1:38071": 778.2578125,
+          "tcp://127.0.0.1:38947": 741.6796875,
+          "tcp://127.0.0.1:40333": 487.765625,
+          "tcp://127.0.0.1:41293": 743.73046875,
+          "tcp://127.0.0.1:41697": 742.93359375,
+          "tcp://127.0.0.1:42721": 744.75,
+          "tcp://127.0.0.1:44671": 772.81640625,
+          "tcp://127.0.0.1:45021": 742.96875,
+          "tcp://127.0.0.1:45285": 794.05859375,
+          "tcp://127.0.0.1:45907": 725.95703125,
+          "tcp://127.0.0.1:46623": 741.79296875
         }
       }
     },
     {
       "compliance": {
         "backfilled": false,
-        "checked_at": "2026-11-30T14:55:41+00:00",
+        "checked_at": "2026-11-03T05:38:28+00:00",
         "cv_version": "2.3.4",
         "environment_warning": false,
         "error": null,
         "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
         "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_tsl_tavg-sl-hxy-lnd_mon_glb/compliance_tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_cVeg_tavg-u-hxy-lnd_mon_glb/compliance_cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
         "suites": [
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ]
       },
-      "duration_seconds": 49.0,
-      "end_time": "2026-11-30 14:55:55",
+      "duration_seconds": 382.0,
+      "end_time": "2026-11-03 05:42:18",
+      "error_message": null,
+      "experiment_id": "amip",
+      "id": 4,
+      "output_summary": {
+        "file_count": 6,
+        "files": [
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "356.9 KiB",
+            "size_bytes": 365454
+          },
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "3.1 MiB",
+            "size_bytes": 3240135
+          },
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "3.1 MiB",
+            "size_bytes": 3234714
+          },
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "3.1 MiB",
+            "size_bytes": 3239348
+          },
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "3.1 MiB",
+            "size_bytes": 3247554
+          },
+          {
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/cVeg/tavg-u-hxy-lnd/g115/v20261103/cVeg_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "666.8 KiB",
+            "size_bytes": 682830
+          }
+        ],
+        "gates": {
+          "range": {
+            "allowed": [
+              0.0,
+              1000.0
+            ],
+            "check_id": "cmip7_ranges",
+            "observed": [
+              0.0,
+              36.57678985595703
+            ],
+            "result": "pass",
+            "units": "kg m-2"
+          },
+          "repack": {
+            "result": "pass",
+            "tool": "cmip7repack"
+          }
+        },
+        "total_bytes": 14010035,
+        "total_size": "13.4 MiB"
+      },
+      "pbs": {
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0738:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0738/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0738:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+        "exit_status": 0,
+        "job_id": "183011026.gadi-pbs",
+        "job_state": "F",
+        "pbs_server": "gadi-pbs-01",
+        "pbs_version": "2024.1.2.20241017100211",
+        "project": "tm70",
+        "qstat_format": "json",
+        "queue": "normalbw-exec",
+        "raw_qstat": {
+          "Exit_status": 0,
+          "Resource_List.jobfs": "107374182400b",
+          "Resource_List.mem": "274877906944b",
+          "Resource_List.mpiprocs": 28,
+          "Resource_List.ncpus": 28,
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0738:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:05:00 2026",
+          "etime": "Tue Nov  3 16:05:00 2026",
+          "exec_host": "gadi-cpu-bdw-0738/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0738:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011026.gadi-pbs",
+          "job_state": "F",
+          "mtime": "Tue Nov  3 16:42:32 2026",
+          "pbs_server": "gadi-pbs-01",
+          "pbs_version": "2024.1.2.20241017100211",
+          "project": "tm70",
+          "qstat_format": "json",
+          "qtime": "Tue Nov  3 16:05:00 2026",
+          "queue": "normalbw-exec",
+          "resources_used.cpupercent": 675,
+          "resources_used.cput": "00:23:05",
+          "resources_used.mem": "11939696kb",
+          "resources_used.ncpus": 28,
+          "resources_used.vmem": "11939696kb",
+          "resources_used.walltime": "00:06:46",
+          "scheduler": "pbs",
+          "stime": "Tue Nov  3 16:35:36 2026"
+        },
+        "resources_requested": {
+          "jobfs": "107374182400b",
+          "mem": "274877906944b",
+          "mpiprocs": 28,
+          "ncpus": 28,
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
+        },
+        "resources_used": {
+          "cpupercent": 675,
+          "cput": "00:23:05",
+          "mem": "11939696kb",
+          "ncpus": 28,
+          "vmem": "11939696kb",
+          "walltime": "00:06:46"
+        },
+        "scheduler": "pbs",
+        "timestamps": {
+          "created_at": "Tue Nov  3 16:05:00 2026",
+          "eligible_at": "Tue Nov  3 16:05:00 2026",
+          "modified_at": "Tue Nov  3 16:42:32 2026",
+          "queued_at": "Tue Nov  3 16:05:00 2026",
+          "started_at": "Tue Nov  3 16:35:36 2026"
+        }
+      },
+      "pbs_job_id": "183011026.gadi-pbs",
+      "start_time": "2026-11-03 05:35:56",
+      "status": "completed",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_cVeg_tavg-u-hxy-lnd_mon_glb/cmor_land_cVeg_tavg-u-hxy-lnd_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_cVeg_tavg-u-hxy-lnd_mon_glb/cmor_land_cVeg_tavg-u-hxy-lnd_mon_glb.out",
+      "variable": "land.cVeg.tavg-u-hxy-lnd.mon.glb",
+      "worker_memory": {
+        "memory_limit_per_worker": "8.07GB",
+        "n_workers": 28,
+        "peak_rss_mb": {
+          "tcp://127.0.0.1:33113": 425.09765625,
+          "tcp://127.0.0.1:34163": 741.94140625,
+          "tcp://127.0.0.1:34805": 735.76171875,
+          "tcp://127.0.0.1:35245": 738.87890625,
+          "tcp://127.0.0.1:36535": 424.015625,
+          "tcp://127.0.0.1:36893": 740.03125,
+          "tcp://127.0.0.1:37947": 635.42578125,
+          "tcp://127.0.0.1:38025": 660.49609375,
+          "tcp://127.0.0.1:38171": 629.73046875,
+          "tcp://127.0.0.1:39017": 424.6015625,
+          "tcp://127.0.0.1:39081": 741.68359375,
+          "tcp://127.0.0.1:39193": 746.87109375,
+          "tcp://127.0.0.1:39331": 421.01953125,
+          "tcp://127.0.0.1:39369": 743.171875,
+          "tcp://127.0.0.1:40289": 628.79296875,
+          "tcp://127.0.0.1:40633": 742.67578125,
+          "tcp://127.0.0.1:40653": 739.5078125,
+          "tcp://127.0.0.1:40683": 419.91796875,
+          "tcp://127.0.0.1:40867": 742.3359375,
+          "tcp://127.0.0.1:41545": 420.27734375,
+          "tcp://127.0.0.1:42355": 741.7578125,
+          "tcp://127.0.0.1:43515": 746.8984375,
+          "tcp://127.0.0.1:43975": 421.83203125,
+          "tcp://127.0.0.1:44001": 740.12890625,
+          "tcp://127.0.0.1:44091": 495.12890625,
+          "tcp://127.0.0.1:44171": 421.5546875,
+          "tcp://127.0.0.1:45655": 427.79296875,
+          "tcp://127.0.0.1:45985": 629.97265625
+        }
+      }
+    },
+    {
+      "compliance": {
+        "backfilled": false,
+        "checked_at": "2026-11-03T05:40:43+00:00",
+        "cv_version": "2.3.4",
+        "environment_warning": false,
+        "error": null,
+        "failed_checks": null,
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+        "passed": true,
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_fBNF_tavg-u-hxy-lnd_mon_glb/compliance_fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
+        "suites": [
+          "cf:1.11",
+          "wcrp_cmip7:1.0"
+        ]
+      },
+      "duration_seconds": 555.0,
+      "end_time": "2026-11-03 05:45:13",
       "error_message": null,
       "experiment_id": "amip",
       "id": 5,
@@ -639,711 +786,46 @@
         "file_count": 6,
         "files": [
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "2.1 MiB",
-            "size_bytes": 2244922
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "99.2 KiB",
+            "size_bytes": 101539
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "21.0 MiB",
-            "size_bytes": 22004312
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "606.9 KiB",
+            "size_bytes": 621512
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "21.0 MiB",
-            "size_bytes": 21989336
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "609.2 KiB",
+            "size_bytes": 623864
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "21.0 MiB",
-            "size_bytes": 21990982
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "611.4 KiB",
+            "size_bytes": 626077
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "21.0 MiB",
-            "size_bytes": 21980506
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "606.6 KiB",
+            "size_bytes": 621124
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tsl/tavg-sl-hxy-lnd/g115/v20261201/tsl_tavg-sl-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "4.2 MiB",
-            "size_bytes": 4435213
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/fBNF/tavg-u-hxy-lnd/g115/v20261103/fBNF_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "144.9 KiB",
+            "size_bytes": 148381
           }
         ],
         "gates": {
           "range": {
             "allowed": [
-              150.0,
-              350.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              215.20062255859375,
-              321.3151550292969
-            ],
-            "result": "pass",
-            "units": "K"
-          },
-          "repack": {
-            "result": "pass",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 94645271,
-        "total_size": "90.3 MiB"
-      },
-      "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0352:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0352/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0352:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185619638.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:54 on (gadi-cpu-bdw-0352:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:53:33 2026",
-          "etime": "Tue Dec  1 01:53:33 2026",
-          "exec_host": "gadi-cpu-bdw-0352/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0352:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185619638.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Tue Dec  1 01:56:07 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:53:33 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 280,
-          "resources_used.cput": "00:02:53",
-          "resources_used.mem": "4246424kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "4246424kb",
-          "resources_used.walltime": "00:01:22",
-          "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:54:36 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 280,
-          "cput": "00:02:53",
-          "mem": "4246424kb",
-          "ncpus": 28,
-          "vmem": "4246424kb",
-          "walltime": "00:01:22"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Tue Dec  1 01:53:33 2026",
-          "eligible_at": "Tue Dec  1 01:53:33 2026",
-          "modified_at": "Tue Dec  1 01:56:07 2026",
-          "queued_at": "Tue Dec  1 01:53:33 2026",
-          "started_at": "Tue Dec  1 01:54:36 2026"
-        }
-      },
-      "pbs_job_id": "185619638.gadi-pbs",
-      "start_time": "2026-11-30 14:55:06",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_tsl_tavg-sl-hxy-lnd_mon_glb/cmor_land_tsl_tavg-sl-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_tsl_tavg-sl-hxy-lnd_mon_glb/cmor_land_tsl_tavg-sl-hxy-lnd_mon_glb.out",
-      "variable": "land.tsl.tavg-sl-hxy-lnd.mon.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:35433": 425.23828125,
-          "tcp://127.0.0.1:35731": 777.76953125,
-          "tcp://127.0.0.1:36511": 747.703125,
-          "tcp://127.0.0.1:36817": 744.79296875,
-          "tcp://127.0.0.1:39293": 409.0703125,
-          "tcp://127.0.0.1:39595": 608.0703125,
-          "tcp://127.0.0.1:40605": 753.4453125,
-          "tcp://127.0.0.1:42995": 409.1640625
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-12-04T06:02:55+00:00",
-        "cv_version": "2.5.10",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/compliance_mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 53.0,
-      "end_time": "2026-12-04 06:03:09",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 6,
-      "output_summary": {
-        "file_count": 6,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "518.5 KiB",
-            "size_bytes": 530990
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "4.7 MiB",
-            "size_bytes": 4924673
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "4.7 MiB",
-            "size_bytes": 4898397
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "4.7 MiB",
-            "size_bytes": 4876669
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "4.7 MiB",
-            "size_bytes": 4877275
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrfso/tavg-u-hxy-lnd/g115/v20261204/mrfso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "987.1 KiB",
-            "size_bytes": 1010826
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              10000.0
+              -0.0001,
+              0.0001
             ],
             "check_id": "cmip7_ranges",
             "observed": [
               0.0,
-              1724.2517479421497
-            ],
-            "result": "pass",
-            "units": "kg m-2"
-          },
-          "repack": {
-            "result": "pass",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 21118830,
-        "total_size": "20.1 MiB"
-      },
-      "pbs": {
-        "comment": "Job run at Fri Dec 04 at 17:01 on (gadi-cpu-bdw-0644:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0644/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0644:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185952335.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Fri Dec 04 at 17:01 on (gadi-cpu-bdw-0644:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Fri Dec  4 16:12:04 2026",
-          "etime": "Fri Dec  4 16:12:04 2026",
-          "exec_host": "gadi-cpu-bdw-0644/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0644:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185952335.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Fri Dec  4 17:03:37 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Fri Dec  4 16:12:04 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 296,
-          "resources_used.cput": "00:03:36",
-          "resources_used.mem": "5116412kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "5116412kb",
-          "resources_used.walltime": "00:01:19",
-          "scheduler": "pbs",
-          "stime": "Fri Dec  4 17:01:53 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 296,
-          "cput": "00:03:36",
-          "mem": "5116412kb",
-          "ncpus": 28,
-          "vmem": "5116412kb",
-          "walltime": "00:01:19"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Fri Dec  4 16:12:04 2026",
-          "eligible_at": "Fri Dec  4 16:12:04 2026",
-          "modified_at": "Fri Dec  4 17:03:37 2026",
-          "queued_at": "Fri Dec  4 16:12:04 2026",
-          "started_at": "Fri Dec  4 17:01:53 2026"
-        }
-      },
-      "pbs_job_id": "185952335.gadi-pbs",
-      "start_time": "2026-12-04 06:02:16",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/cmor_landIce_mrfso_tavg-u-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_mrfso_tavg-u-hxy-lnd_mon_glb/cmor_landIce_mrfso_tavg-u-hxy-lnd_mon_glb.out",
-      "variable": "landIce.mrfso.tavg-u-hxy-lnd.mon.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "14.22GB",
-        "n_workers": 9,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:33577": 815.1796875,
-          "tcp://127.0.0.1:33665": 1014.1015625,
-          "tcp://127.0.0.1:34157": 816.69921875,
-          "tcp://127.0.0.1:35235": 1020.65625,
-          "tcp://127.0.0.1:39755": 1007.24609375,
-          "tcp://127.0.0.1:41639": 1004.3515625,
-          "tcp://127.0.0.1:44985": 781.4140625,
-          "tcp://127.0.0.1:46103": 437.22265625,
-          "tcp://127.0.0.1:46811": 1014.30859375
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-11-30T15:01:14+00:00",
-        "cv_version": "2.3.4",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_mrsol_tavg-d10cm-hxy-lnd_mon_glb/compliance_mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 46.0,
-      "end_time": "2026-11-30 15:01:25",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 7,
-      "output_summary": {
-        "file_count": 6,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "714.1 KiB",
-            "size_bytes": 731263
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "6.6 MiB",
-            "size_bytes": 6883702
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "6.6 MiB",
-            "size_bytes": 6893024
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "6.6 MiB",
-            "size_bytes": 6904492
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "6.6 MiB",
-            "size_bytes": 6927621
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrsol/tavg-d10cm-hxy-lnd/g115/v20261201/mrsol_tavg-d10cm-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "1.4 MiB",
-            "size_bytes": 1433695
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              10000.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              3.399490708654577,
-              47.89999954421799
-            ],
-            "result": "pass",
-            "units": "kg m-2"
-          },
-          "repack": {
-            "result": "pass",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 29773797,
-        "total_size": "28.4 MiB"
-      },
-      "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0519:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0519/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0519:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185620072.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0519:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:58:34 2026",
-          "etime": "Tue Dec  1 01:58:34 2026",
-          "exec_host": "gadi-cpu-bdw-0519/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0519:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185620072.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Tue Dec  1 02:01:44 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:58:34 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 232,
-          "resources_used.cput": "00:02:42",
-          "resources_used.mem": "4110360kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "4110360kb",
-          "resources_used.walltime": "00:01:45",
-          "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:59:42 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 232,
-          "cput": "00:02:42",
-          "mem": "4110360kb",
-          "ncpus": 28,
-          "vmem": "4110360kb",
-          "walltime": "00:01:45"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Tue Dec  1 01:58:34 2026",
-          "eligible_at": "Tue Dec  1 01:58:34 2026",
-          "modified_at": "Tue Dec  1 02:01:44 2026",
-          "queued_at": "Tue Dec  1 01:58:34 2026",
-          "started_at": "Tue Dec  1 01:59:42 2026"
-        }
-      },
-      "pbs_job_id": "185620072.gadi-pbs",
-      "start_time": "2026-11-30 15:00:39",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrsol_tavg-d10cm-hxy-lnd_mon_glb/cmor_land_mrsol_tavg-d10cm-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrsol_tavg-d10cm-hxy-lnd_mon_glb/cmor_land_mrsol_tavg-d10cm-hxy-lnd_mon_glb.out",
-      "variable": "land.mrsol.tavg-d10cm-hxy-lnd.mon.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:33231": 747.1796875,
-          "tcp://127.0.0.1:35581": 752.09375,
-          "tcp://127.0.0.1:36153": 750.96875,
-          "tcp://127.0.0.1:38521": 407.65625,
-          "tcp://127.0.0.1:40251": 422.14453125,
-          "tcp://127.0.0.1:43145": 763.38671875,
-          "tcp://127.0.0.1:44687": 408.99609375,
-          "tcp://127.0.0.1:46637": 594.81640625
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-11-30T15:01:43+00:00",
-        "cv_version": "2.3.4",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_mrso_tavg-u-hxy-lnd_mon_glb/compliance_mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 46.0,
-      "end_time": "2026-11-30 15:01:52",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 8,
-      "output_summary": {
-        "file_count": 6,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "358.9 KiB",
-            "size_bytes": 367530
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "3.1 MiB",
-            "size_bytes": 3265555
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "3.1 MiB",
-            "size_bytes": 3280795
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "3.1 MiB",
-            "size_bytes": 3293310
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "3.2 MiB",
-            "size_bytes": 3308586
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/mrso/tavg-u-hxy-lnd/g115/v20261201/mrso_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "680.9 KiB",
-            "size_bytes": 697223
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              10000.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              281.155517578125,
-              2167.69677734375
-            ],
-            "result": "pass",
-            "units": "kg m-2"
-          },
-          "repack": {
-            "result": "pass",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 14212999,
-        "total_size": "13.6 MiB"
-      },
-      "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0523:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0523/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0523:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185620076.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0523:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:58:34 2026",
-          "etime": "Tue Dec  1 01:58:34 2026",
-          "exec_host": "gadi-cpu-bdw-0523/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0523:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185620076.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Tue Dec  1 02:02:04 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:58:34 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 149,
-          "resources_used.cput": "00:02:45",
-          "resources_used.mem": "4010784kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "4010784kb",
-          "resources_used.walltime": "00:02:12",
-          "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:59:42 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 149,
-          "cput": "00:02:45",
-          "mem": "4010784kb",
-          "ncpus": 28,
-          "vmem": "4010784kb",
-          "walltime": "00:02:12"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Tue Dec  1 01:58:34 2026",
-          "eligible_at": "Tue Dec  1 01:58:34 2026",
-          "modified_at": "Tue Dec  1 02:02:04 2026",
-          "queued_at": "Tue Dec  1 01:58:34 2026",
-          "started_at": "Tue Dec  1 01:59:42 2026"
-        }
-      },
-      "pbs_job_id": "185620076.gadi-pbs",
-      "start_time": "2026-11-30 15:01:06",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrso_tavg-u-hxy-lnd_mon_glb/cmor_land_mrso_tavg-u-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrso_tavg-u-hxy-lnd_mon_glb/cmor_land_mrso_tavg-u-hxy-lnd_mon_glb.out",
-      "variable": "land.mrso.tavg-u-hxy-lnd.mon.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:33765": 753.59375,
-          "tcp://127.0.0.1:34557": 409.77734375,
-          "tcp://127.0.0.1:35141": 741.39453125,
-          "tcp://127.0.0.1:37161": 768.13671875,
-          "tcp://127.0.0.1:40375": 584.7890625,
-          "tcp://127.0.0.1:42007": 409.37109375,
-          "tcp://127.0.0.1:45663": 744.25390625,
-          "tcp://127.0.0.1:46623": 408.578125
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-11-30T15:01:15+00:00",
-        "cv_version": "2.3.4",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_tran_tavg-u-hxy-lnd_mon_glb/compliance_tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 49.0,
-      "end_time": "2026-11-30 15:01:27",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 9,
-      "output_summary": {
-        "file_count": 6,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "362.7 KiB",
-            "size_bytes": 371360
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "3.2 MiB",
-            "size_bytes": 3322886
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "3.2 MiB",
-            "size_bytes": 3335526
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "3.2 MiB",
-            "size_bytes": 3339208
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "3.2 MiB",
-            "size_bytes": 3339901
-          },
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/tran/tavg-u-hxy-lnd/g115/v20261201/tran_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "685.6 KiB",
-            "size_bytes": 702080
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              -0.05,
-              0.05
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              0.0,
-              5.827361383126117e-05
+              4.45460890396987e-10
             ],
             "result": "pass",
             "units": "kg m-2 s-1"
@@ -1353,15 +835,15 @@
             "tool": "cmip7repack"
           }
         },
-        "total_bytes": 14410961,
-        "total_size": "13.7 MiB"
+        "total_bytes": 2742497,
+        "total_size": "2.6 MiB"
       },
       "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0529:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0529/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0529:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0772:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0772/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0772:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
         "exit_status": 0,
-        "job_id": "185620079.gadi-pbs",
+        "job_id": "183011029.gadi-pbs",
         "job_state": "F",
         "pbs_server": "gadi-pbs-01",
         "pbs_version": "2024.1.2.20241017100211",
@@ -1371,457 +853,153 @@
         "raw_qstat": {
           "Exit_status": 0,
           "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
+          "Resource_List.mem": "274877906944b",
           "Resource_List.mpiprocs": 28,
           "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0529:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:58:34 2026",
-          "etime": "Tue Dec  1 01:58:34 2026",
-          "exec_host": "gadi-cpu-bdw-0529/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0529:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185620079.gadi-pbs",
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0772:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:05:00 2026",
+          "etime": "Tue Nov  3 16:05:00 2026",
+          "exec_host": "gadi-cpu-bdw-0772/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0772:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011029.gadi-pbs",
           "job_state": "F",
-          "mtime": "Tue Dec  1 02:01:46 2026",
+          "mtime": "Tue Nov  3 16:45:26 2026",
           "pbs_server": "gadi-pbs-01",
           "pbs_version": "2024.1.2.20241017100211",
           "project": "tm70",
           "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:58:34 2026",
+          "qtime": "Tue Nov  3 16:05:00 2026",
           "queue": "normalbw-exec",
-          "resources_used.cpupercent": 241,
-          "resources_used.cput": "00:03:11",
-          "resources_used.mem": "5693760kb",
+          "resources_used.cpupercent": 477,
+          "resources_used.cput": "00:33:25",
+          "resources_used.mem": "10460508kb",
           "resources_used.ncpus": 28,
-          "resources_used.vmem": "5693760kb",
-          "resources_used.walltime": "00:01:46",
+          "resources_used.vmem": "10460508kb",
+          "resources_used.walltime": "00:09:38",
           "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:59:42 2026"
+          "stime": "Tue Nov  3 16:35:38 2026"
         },
         "resources_requested": {
           "jobfs": "107374182400b",
-          "mem": "137438953472b",
+          "mem": "274877906944b",
           "mpiprocs": 28,
           "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
         },
         "resources_used": {
-          "cpupercent": 241,
-          "cput": "00:03:11",
-          "mem": "5693760kb",
+          "cpupercent": 477,
+          "cput": "00:33:25",
+          "mem": "10460508kb",
           "ncpus": 28,
-          "vmem": "5693760kb",
-          "walltime": "00:01:46"
+          "vmem": "10460508kb",
+          "walltime": "00:09:38"
         },
         "scheduler": "pbs",
         "timestamps": {
-          "created_at": "Tue Dec  1 01:58:34 2026",
-          "eligible_at": "Tue Dec  1 01:58:34 2026",
-          "modified_at": "Tue Dec  1 02:01:46 2026",
-          "queued_at": "Tue Dec  1 01:58:34 2026",
-          "started_at": "Tue Dec  1 01:59:42 2026"
+          "created_at": "Tue Nov  3 16:05:00 2026",
+          "eligible_at": "Tue Nov  3 16:05:00 2026",
+          "modified_at": "Tue Nov  3 16:45:26 2026",
+          "queued_at": "Tue Nov  3 16:05:00 2026",
+          "started_at": "Tue Nov  3 16:35:38 2026"
         }
       },
-      "pbs_job_id": "185620079.gadi-pbs",
-      "start_time": "2026-11-30 15:00:38",
+      "pbs_job_id": "183011029.gadi-pbs",
+      "start_time": "2026-11-03 05:35:58",
       "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_tran_tavg-u-hxy-lnd_mon_glb/cmor_land_tran_tavg-u-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_tran_tavg-u-hxy-lnd_mon_glb/cmor_land_tran_tavg-u-hxy-lnd_mon_glb.out",
-      "variable": "land.tran.tavg-u-hxy-lnd.mon.glb",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_fBNF_tavg-u-hxy-lnd_mon_glb/cmor_land_fBNF_tavg-u-hxy-lnd_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_fBNF_tavg-u-hxy-lnd_mon_glb/cmor_land_fBNF_tavg-u-hxy-lnd_mon_glb.out",
+      "variable": "land.fBNF.tavg-u-hxy-lnd.mon.glb",
       "worker_memory": {
-        "memory_limit_per_worker": "14.08GB",
-        "n_workers": 8,
+        "memory_limit_per_worker": "8.07GB",
+        "n_workers": 28,
         "peak_rss_mb": {
-          "tcp://127.0.0.1:33379": 776.48046875,
-          "tcp://127.0.0.1:34813": 941.07421875,
-          "tcp://127.0.0.1:38511": 796.6796875,
-          "tcp://127.0.0.1:41893": 817.00390625,
-          "tcp://127.0.0.1:43741": 817.87109375,
-          "tcp://127.0.0.1:43983": 786.4765625,
-          "tcp://127.0.0.1:44463": 887.87890625,
-          "tcp://127.0.0.1:46835": 786.578125
+          "tcp://127.0.0.1:32813": 390.125,
+          "tcp://127.0.0.1:33173": 513.92578125,
+          "tcp://127.0.0.1:33761": 725.98046875,
+          "tcp://127.0.0.1:34531": 738.4765625,
+          "tcp://127.0.0.1:34737": 535.60546875,
+          "tcp://127.0.0.1:34765": 505.1875,
+          "tcp://127.0.0.1:35351": 740.01171875,
+          "tcp://127.0.0.1:35777": 408.06640625,
+          "tcp://127.0.0.1:36099": 744.47265625,
+          "tcp://127.0.0.1:36421": 740.23046875,
+          "tcp://127.0.0.1:37149": 392.39453125,
+          "tcp://127.0.0.1:37381": 394.2734375,
+          "tcp://127.0.0.1:37569": 741.76171875,
+          "tcp://127.0.0.1:37789": 758.6328125,
+          "tcp://127.0.0.1:38181": 515.98828125,
+          "tcp://127.0.0.1:38779": 430.3828125,
+          "tcp://127.0.0.1:40411": 513.48046875,
+          "tcp://127.0.0.1:40579": 742.00390625,
+          "tcp://127.0.0.1:41221": 512.875,
+          "tcp://127.0.0.1:42239": 429.50390625,
+          "tcp://127.0.0.1:42653": 741.34375,
+          "tcp://127.0.0.1:42661": 507.7421875,
+          "tcp://127.0.0.1:43429": 759.91015625,
+          "tcp://127.0.0.1:43821": 426.0078125,
+          "tcp://127.0.0.1:44813": 740.61328125,
+          "tcp://127.0.0.1:45605": 424.47265625,
+          "tcp://127.0.0.1:45949": 744.8828125,
+          "tcp://127.0.0.1:46553": 746.51171875
         }
       }
     },
     {
       "compliance": {
         "backfilled": false,
-        "checked_at": "2026-11-30T15:01:20+00:00",
+        "checked_at": "2026-11-03T05:38:25+00:00",
         "cv_version": "2.3.4",
         "environment_warning": false,
         "error": null,
         "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/fx/mrsofc/ti-u-hxy-lnd/g115/v20261201/mrsofc_ti-u-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.nc",
+        "file": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
         "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_mrsofc_ti-u-hxy-lnd_fx_glb/compliance_mrsofc_ti-u-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.json",
+        "report_path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/landIce_snc_tavg-u-hxy-lnd_mon_glb/compliance_snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
         "suites": [
           "cf:1.11",
           "wcrp_cmip7:1.0"
         ]
       },
-      "duration_seconds": 42.0,
-      "end_time": "2026-11-30 15:01:20",
+      "duration_seconds": 537.0,
+      "end_time": "2026-11-03 05:44:55",
       "error_message": null,
       "experiment_id": "amip",
-      "id": 10,
-      "output_summary": {
-        "file_count": 1,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/fx/mrsofc/ti-u-hxy-lnd/g115/v20261201/mrsofc_ti-u-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.nc",
-            "size": "247.5 KiB",
-            "size_bytes": 253401
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              10000.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              0.0,
-              1766.021525742412
-            ],
-            "result": "pass",
-            "units": "kg m-2"
-          },
-          "repack": {
-            "message": "cmip7repack left mrsofc uncompressed (chunking contiguous, filters {'zlib': False, 'szip': False, 'zstd': False, 'bzip2': False, 'blosc': False, 'shuffle': False, 'complevel': 0, 'fletcher32': False})",
-            "result": "warn",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 253401,
-        "total_size": "247.5 KiB"
-      },
-      "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0532:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0532/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0532:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185620083.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0532:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:58:34 2026",
-          "etime": "Tue Dec  1 01:58:34 2026",
-          "exec_host": "gadi-cpu-bdw-0532/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0532:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185620083.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Tue Dec  1 02:01:38 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:58:34 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 548,
-          "resources_used.cput": "00:05:30",
-          "resources_used.mem": "7214252kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "7214252kb",
-          "resources_used.walltime": "00:01:40",
-          "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:59:43 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 548,
-          "cput": "00:05:30",
-          "mem": "7214252kb",
-          "ncpus": 28,
-          "vmem": "7214252kb",
-          "walltime": "00:01:40"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Tue Dec  1 01:58:34 2026",
-          "eligible_at": "Tue Dec  1 01:58:34 2026",
-          "modified_at": "Tue Dec  1 02:01:38 2026",
-          "queued_at": "Tue Dec  1 01:58:34 2026",
-          "started_at": "Tue Dec  1 01:59:43 2026"
-        }
-      },
-      "pbs_job_id": "185620083.gadi-pbs",
-      "start_time": "2026-11-30 15:00:38",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrsofc_ti-u-hxy-lnd_fx_glb/cmor_land_mrsofc_ti-u-hxy-lnd_fx_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_mrsofc_ti-u-hxy-lnd_fx_glb/cmor_land_mrsofc_ti-u-hxy-lnd_fx_glb.out",
-      "variable": "land.mrsofc.ti-u-hxy-lnd.fx.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "4.02GB",
-        "n_workers": 28,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:32961": 355.99609375,
-          "tcp://127.0.0.1:33119": 356.51171875,
-          "tcp://127.0.0.1:33921": 355.99609375,
-          "tcp://127.0.0.1:34111": 356.51171875,
-          "tcp://127.0.0.1:34343": 355.99609375,
-          "tcp://127.0.0.1:34681": 355.99609375,
-          "tcp://127.0.0.1:35939": 356.51171875,
-          "tcp://127.0.0.1:36211": 355.99609375,
-          "tcp://127.0.0.1:36705": 355.99609375,
-          "tcp://127.0.0.1:37515": 356.51171875,
-          "tcp://127.0.0.1:38193": 356.52734375,
-          "tcp://127.0.0.1:38639": 355.73828125,
-          "tcp://127.0.0.1:38711": 356.00390625,
-          "tcp://127.0.0.1:39675": 356.00390625,
-          "tcp://127.0.0.1:39761": 356.00390625,
-          "tcp://127.0.0.1:40059": 355.73828125,
-          "tcp://127.0.0.1:40157": 355.99609375,
-          "tcp://127.0.0.1:40317": 356.51171875,
-          "tcp://127.0.0.1:40667": 355.99609375,
-          "tcp://127.0.0.1:41913": 355.99609375,
-          "tcp://127.0.0.1:42481": 355.73828125,
-          "tcp://127.0.0.1:42919": 355.73828125,
-          "tcp://127.0.0.1:43677": 355.99609375,
-          "tcp://127.0.0.1:44143": 355.99609375,
-          "tcp://127.0.0.1:45101": 356.51171875,
-          "tcp://127.0.0.1:45163": 355.99609375,
-          "tcp://127.0.0.1:45219": 356.51171875,
-          "tcp://127.0.0.1:46129": 355.99609375
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-11-30T15:01:20+00:00",
-        "cv_version": "2.3.4",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/fx/slthick/ti-sl-hxy-lnd/g115/v20261201/slthick_ti-sl-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/land_slthick_ti-sl-hxy-lnd_fx_glb/compliance_slthick_ti-sl-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 40.0,
-      "end_time": "2026-11-30 15:01:20",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 11,
-      "output_summary": {
-        "file_count": 1,
-        "files": [
-          {
-            "path": "/g/data/im55/admin/incoming/20260930/correct_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/fx/slthick/ti-sl-hxy-lnd/g115/v20261201/slthick_ti-sl-hxy-lnd_fx_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1.nc",
-            "size": "685.7 KiB",
-            "size_bytes": 702131
-          }
-        ],
-        "gates": {
-          "range": {
-            "allowed": [
-              0.0,
-              100.0
-            ],
-            "check_id": "cmip7_ranges",
-            "observed": [
-              0.02199999988079071,
-              2.871999979019165
-            ],
-            "result": "pass",
-            "units": "m"
-          },
-          "repack": {
-            "message": "cmip7repack left slthick uncompressed (chunking contiguous, filters {'zlib': False, 'szip': False, 'zstd': False, 'bzip2': False, 'blosc': False, 'shuffle': False, 'complevel': 0, 'fletcher32': False})",
-            "result": "warn",
-            "tool": "cmip7repack"
-          }
-        },
-        "total_bytes": 702131,
-        "total_size": "685.7 KiB"
-      },
-      "pbs": {
-        "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0534:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0534/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0534:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-        "exit_status": 0,
-        "job_id": "185620085.gadi-pbs",
-        "job_state": "F",
-        "pbs_server": "gadi-pbs-01",
-        "pbs_version": "2024.1.2.20241017100211",
-        "project": "tm70",
-        "qstat_format": "json",
-        "queue": "normalbw-exec",
-        "raw_qstat": {
-          "Exit_status": 0,
-          "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
-          "Resource_List.mpiprocs": 28,
-          "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Tue Dec 01 at 01:59 on (gadi-cpu-bdw-0534:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Tue Dec  1 01:58:34 2026",
-          "etime": "Tue Dec  1 01:58:35 2026",
-          "exec_host": "gadi-cpu-bdw-0534/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0534:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185620085.gadi-pbs",
-          "job_state": "F",
-          "mtime": "Tue Dec  1 02:01:38 2026",
-          "pbs_server": "gadi-pbs-01",
-          "pbs_version": "2024.1.2.20241017100211",
-          "project": "tm70",
-          "qstat_format": "json",
-          "qtime": "Tue Dec  1 01:58:35 2026",
-          "queue": "normalbw-exec",
-          "resources_used.cpupercent": 527,
-          "resources_used.cput": "00:05:38",
-          "resources_used.mem": "7218096kb",
-          "resources_used.ncpus": 28,
-          "resources_used.vmem": "7218096kb",
-          "resources_used.walltime": "00:01:40",
-          "scheduler": "pbs",
-          "stime": "Tue Dec  1 01:59:43 2026"
-        },
-        "resources_requested": {
-          "jobfs": "107374182400b",
-          "mem": "137438953472b",
-          "mpiprocs": 28,
-          "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
-        },
-        "resources_used": {
-          "cpupercent": 527,
-          "cput": "00:05:38",
-          "mem": "7218096kb",
-          "ncpus": 28,
-          "vmem": "7218096kb",
-          "walltime": "00:01:40"
-        },
-        "scheduler": "pbs",
-        "timestamps": {
-          "created_at": "Tue Dec  1 01:58:34 2026",
-          "eligible_at": "Tue Dec  1 01:58:35 2026",
-          "modified_at": "Tue Dec  1 02:01:38 2026",
-          "queued_at": "Tue Dec  1 01:58:35 2026",
-          "started_at": "Tue Dec  1 01:59:43 2026"
-        }
-      },
-      "pbs_job_id": "185620085.gadi-pbs",
-      "start_time": "2026-11-30 15:00:40",
-      "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_slthick_ti-sl-hxy-lnd_fx_glb/cmor_land_slthick_ti-sl-hxy-lnd_fx_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/land_slthick_ti-sl-hxy-lnd_fx_glb/cmor_land_slthick_ti-sl-hxy-lnd_fx_glb.out",
-      "variable": "land.slthick.ti-sl-hxy-lnd.fx.glb",
-      "worker_memory": {
-        "memory_limit_per_worker": "4.02GB",
-        "n_workers": 28,
-        "peak_rss_mb": {
-          "tcp://127.0.0.1:33121": 357.4453125,
-          "tcp://127.0.0.1:33381": 356.83984375,
-          "tcp://127.0.0.1:33615": 356.7578125,
-          "tcp://127.0.0.1:33753": 357.01953125,
-          "tcp://127.0.0.1:33889": 357.23046875,
-          "tcp://127.0.0.1:33957": 357.01953125,
-          "tcp://127.0.0.1:37169": 357.23046875,
-          "tcp://127.0.0.1:37779": 357.23046875,
-          "tcp://127.0.0.1:37939": 357.01953125,
-          "tcp://127.0.0.1:37977": 357.6796875,
-          "tcp://127.0.0.1:38231": 357.6796875,
-          "tcp://127.0.0.1:38949": 357.01953125,
-          "tcp://127.0.0.1:39393": 357.6796875,
-          "tcp://127.0.0.1:39621": 357.01953125,
-          "tcp://127.0.0.1:39891": 357.6796875,
-          "tcp://127.0.0.1:40789": 357.6796875,
-          "tcp://127.0.0.1:41069": 357.23046875,
-          "tcp://127.0.0.1:41237": 357.6796875,
-          "tcp://127.0.0.1:41279": 357.23046875,
-          "tcp://127.0.0.1:41319": 357.6796875,
-          "tcp://127.0.0.1:41845": 356.7578125,
-          "tcp://127.0.0.1:42753": 357.4453125,
-          "tcp://127.0.0.1:42837": 357.01953125,
-          "tcp://127.0.0.1:43529": 357.6796875,
-          "tcp://127.0.0.1:43561": 357.01953125,
-          "tcp://127.0.0.1:44173": 357.4453125,
-          "tcp://127.0.0.1:44743": 356.609375,
-          "tcp://127.0.0.1:45173": 357.6796875
-        }
-      }
-    },
-    {
-      "compliance": {
-        "backfilled": false,
-        "checked_at": "2026-12-04T05:06:42+00:00",
-        "cv_version": "2.5.10",
-        "environment_warning": false,
-        "error": null,
-        "failed_checks": null,
-        "file": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-        "passed": true,
-        "report_path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/logs/landIce_snc_tavg-u-hxy-lnd_mon_glb/compliance_snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.json",
-        "suites": [
-          "cf:1.11",
-          "wcrp_cmip7:1.0"
-        ]
-      },
-      "duration_seconds": 121.0,
-      "end_time": "2026-12-04 05:07:36",
-      "error_message": null,
-      "experiment_id": "amip",
-      "id": 12,
+      "id": 6,
       "output_summary": {
         "file_count": 6,
         "files": [
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
-            "size": "271.3 KiB",
-            "size_bytes": 277838
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_197901-197912.nc",
+            "size": "135.9 KiB",
+            "size_bytes": 139132
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
-            "size": "2.3 MiB",
-            "size_bytes": 2378648
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_198001-198912.nc",
+            "size": "966.8 KiB",
+            "size_bytes": 989964
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
-            "size": "2.3 MiB",
-            "size_bytes": 2382831
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_199001-199912.nc",
+            "size": "967.7 KiB",
+            "size_bytes": 990942
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
-            "size": "2.3 MiB",
-            "size_bytes": 2375765
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_200001-200912.nc",
+            "size": "967.8 KiB",
+            "size_bytes": 991008
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
-            "size": "2.3 MiB",
-            "size_bytes": 2364614
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_201001-201912.nc",
+            "size": "960.4 KiB",
+            "size_bytes": 983454
           },
           {
-            "path": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261204/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
-            "size": "501.5 KiB",
-            "size_bytes": 513534
+            "path": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/MIP-DRS7/CMIP7/CMIP/ACCESS-Consortium/ACCESS-ESM1-6/amip/r9i1p1f1/glb/mon/snc/tavg-u-hxy-lnd/g115/v20261103/snc_tavg-u-hxy-lnd_mon_glb_g115_ACCESS-ESM1-6_amip_r9i1p1f1_202001-202112.nc",
+            "size": "225.1 KiB",
+            "size_bytes": 230453
           }
         ],
         "gates": {
@@ -1833,7 +1011,7 @@
             "check_id": "cmip7_ranges",
             "observed": [
               0.0,
-              100.0
+              100.00001525878906
             ],
             "result": "pass",
             "units": "%"
@@ -1843,15 +1021,15 @@
             "tool": "cmip7repack"
           }
         },
-        "total_bytes": 10293230,
-        "total_size": "9.8 MiB"
+        "total_bytes": 4324953,
+        "total_size": "4.1 MiB"
       },
       "pbs": {
-        "comment": "Job run at Fri Dec 04 at 16:04 on (gadi-cpu-bdw-0547:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-        "exec_host": "gadi-cpu-bdw-0547/0*28",
-        "exec_vnode": "(gadi-cpu-bdw-0547:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
+        "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0777:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+        "exec_host": "gadi-cpu-bdw-0777/0*28",
+        "exec_vnode": "(gadi-cpu-bdw-0777:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
         "exit_status": 0,
-        "job_id": "185951198.gadi-pbs",
+        "job_id": "183011031.gadi-pbs",
         "job_state": "F",
         "pbs_server": "gadi-pbs-01",
         "pbs_version": "2024.1.2.20241017100211",
@@ -1861,89 +1039,97 @@
         "raw_qstat": {
           "Exit_status": 0,
           "Resource_List.jobfs": "107374182400b",
-          "Resource_List.mem": "137438953472b",
+          "Resource_List.mem": "274877906944b",
           "Resource_List.mpiprocs": 28,
           "Resource_List.ncpus": 28,
-          "Resource_List.storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "Resource_List.walltime": "03:00:00",
-          "comment": "Job run at Fri Dec 04 at 16:04 on (gadi-cpu-bdw-0547:ncpus=28:mem=134217728kb:jobfs=104857600kb) and finished",
-          "ctime": "Fri Dec  4 16:02:02 2026",
-          "etime": "Fri Dec  4 16:02:02 2026",
-          "exec_host": "gadi-cpu-bdw-0547/0*28",
-          "exec_vnode": "(gadi-cpu-bdw-0547:ncpus=28:mem=134217728kb:jobfs=104857600kb)",
-          "job_id": "185951198.gadi-pbs",
+          "Resource_List.storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "Resource_List.walltime": "01:00:00",
+          "comment": "Job run at Tue Nov 03 at 16:35 on (gadi-cpu-bdw-0777:ncpus=28:mem=268435456kb:jobfs=104857600kb) and finished",
+          "ctime": "Tue Nov  3 16:05:01 2026",
+          "etime": "Tue Nov  3 16:05:01 2026",
+          "exec_host": "gadi-cpu-bdw-0777/0*28",
+          "exec_vnode": "(gadi-cpu-bdw-0777:ncpus=28:mem=268435456kb:jobfs=104857600kb)",
+          "job_id": "183011031.gadi-pbs",
           "job_state": "F",
-          "mtime": "Fri Dec  4 16:07:58 2026",
+          "mtime": "Tue Nov  3 16:45:09 2026",
           "pbs_server": "gadi-pbs-01",
           "pbs_version": "2024.1.2.20241017100211",
           "project": "tm70",
           "qstat_format": "json",
-          "qtime": "Fri Dec  4 16:02:02 2026",
+          "qtime": "Tue Nov  3 16:05:01 2026",
           "queue": "normalbw-exec",
-          "resources_used.cpupercent": 779,
-          "resources_used.cput": "00:15:47",
-          "resources_used.mem": "23040160kb",
+          "resources_used.cpupercent": 700,
+          "resources_used.cput": "00:28:50",
+          "resources_used.mem": "10466180kb",
           "resources_used.ncpus": 28,
-          "resources_used.vmem": "23040160kb",
-          "resources_used.walltime": "00:02:46",
+          "resources_used.vmem": "10466180kb",
+          "resources_used.walltime": "00:09:20",
           "scheduler": "pbs",
-          "stime": "Fri Dec  4 16:04:55 2026"
+          "stime": "Tue Nov  3 16:35:38 2026"
         },
         "resources_requested": {
           "jobfs": "107374182400b",
-          "mem": "137438953472b",
+          "mem": "274877906944b",
           "mpiprocs": 28,
           "ncpus": 28,
-          "storage": "gdata/xp65+gdata/im55+gdata/tm70+scratch/p73+gdata/p73+scratch/tm70",
-          "walltime": "03:00:00"
+          "storage": "scratch/tm70+gdata/p73+gdata/xp65+gdata/tm70+gdata/im55+scratch/p73",
+          "walltime": "01:00:00"
         },
         "resources_used": {
-          "cpupercent": 779,
-          "cput": "00:15:47",
-          "mem": "23040160kb",
+          "cpupercent": 700,
+          "cput": "00:28:50",
+          "mem": "10466180kb",
           "ncpus": 28,
-          "vmem": "23040160kb",
-          "walltime": "00:02:46"
+          "vmem": "10466180kb",
+          "walltime": "00:09:20"
         },
         "scheduler": "pbs",
         "timestamps": {
-          "created_at": "Fri Dec  4 16:02:02 2026",
-          "eligible_at": "Fri Dec  4 16:02:02 2026",
-          "modified_at": "Fri Dec  4 16:07:58 2026",
-          "queued_at": "Fri Dec  4 16:02:02 2026",
-          "started_at": "Fri Dec  4 16:04:55 2026"
+          "created_at": "Tue Nov  3 16:05:01 2026",
+          "eligible_at": "Tue Nov  3 16:05:01 2026",
+          "modified_at": "Tue Nov  3 16:45:09 2026",
+          "queued_at": "Tue Nov  3 16:05:01 2026",
+          "started_at": "Tue Nov  3 16:35:38 2026"
         }
       },
-      "pbs_job_id": "185951198.gadi-pbs",
-      "start_time": "2026-12-04 05:05:35",
+      "pbs_job_id": "183011031.gadi-pbs",
+      "start_time": "2026-11-03 05:35:58",
       "status": "completed",
-      "stderr": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_snc_tavg-u-hxy-lnd_mon_glb/cmor_landIce_snc_tavg-u-hxy-lnd_mon_glb.err",
-      "stdout": "/g/data/im55/admin/incoming/20260930/corrected_v2/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_snc_tavg-u-hxy-lnd_mon_glb/cmor_landIce_snc_tavg-u-hxy-lnd_mon_glb.out",
+      "stderr": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_snc_tavg-u-hxy-lnd_mon_glb/cmor_landIce_snc_tavg-u-hxy-lnd_mon_glb.err",
+      "stdout": "/g/data/im55/admin/incoming/20260930/corrected/amip/amip-amip-1.0-r9i1p1f1-f454c80c/landIce_snc_tavg-u-hxy-lnd_mon_glb/cmor_landIce_snc_tavg-u-hxy-lnd_mon_glb.out",
       "variable": "landIce.snc.tavg-u-hxy-lnd.mon.glb",
       "worker_memory": {
-        "memory_limit_per_worker": "5.63GB",
-        "n_workers": 20,
+        "memory_limit_per_worker": "8.07GB",
+        "n_workers": 28,
         "peak_rss_mb": {
-          "tcp://127.0.0.1:34739": 1857.28515625,
-          "tcp://127.0.0.1:36509": 2189.4921875,
-          "tcp://127.0.0.1:37229": 1454.33203125,
-          "tcp://127.0.0.1:38353": 1973.54296875,
-          "tcp://127.0.0.1:39329": 2142.89453125,
-          "tcp://127.0.0.1:39389": 2170.734375,
-          "tcp://127.0.0.1:39435": 2078.94140625,
-          "tcp://127.0.0.1:39443": 2326.234375,
-          "tcp://127.0.0.1:40003": 2000.65625,
-          "tcp://127.0.0.1:41919": 1802.60546875,
-          "tcp://127.0.0.1:42835": 2193.79296875,
-          "tcp://127.0.0.1:42923": 2109.21484375,
-          "tcp://127.0.0.1:42963": 2187.0625,
-          "tcp://127.0.0.1:43197": 1869.51171875,
-          "tcp://127.0.0.1:43975": 2158.07421875,
-          "tcp://127.0.0.1:44035": 2187.21484375,
-          "tcp://127.0.0.1:44869": 1976.93359375,
-          "tcp://127.0.0.1:45159": 2146.859375,
-          "tcp://127.0.0.1:45471": 1323.64453125,
-          "tcp://127.0.0.1:46527": 2261.484375
+          "tcp://127.0.0.1:33197": 743.22265625,
+          "tcp://127.0.0.1:33625": 388.6015625,
+          "tcp://127.0.0.1:34971": 725.234375,
+          "tcp://127.0.0.1:36367": 743.33984375,
+          "tcp://127.0.0.1:37571": 739.6484375,
+          "tcp://127.0.0.1:37661": 513.6796875,
+          "tcp://127.0.0.1:37757": 743.59375,
+          "tcp://127.0.0.1:38763": 740.5390625,
+          "tcp://127.0.0.1:39267": 426.26953125,
+          "tcp://127.0.0.1:39753": 503.51171875,
+          "tcp://127.0.0.1:39861": 725.6796875,
+          "tcp://127.0.0.1:40419": 510.5,
+          "tcp://127.0.0.1:40947": 512.02734375,
+          "tcp://127.0.0.1:41053": 426.19140625,
+          "tcp://127.0.0.1:41171": 740.390625,
+          "tcp://127.0.0.1:41477": 428.19921875,
+          "tcp://127.0.0.1:41643": 427.328125,
+          "tcp://127.0.0.1:41877": 740.4921875,
+          "tcp://127.0.0.1:42157": 758.6171875,
+          "tcp://127.0.0.1:42333": 441.86328125,
+          "tcp://127.0.0.1:43353": 391.26953125,
+          "tcp://127.0.0.1:44215": 737.96875,
+          "tcp://127.0.0.1:44359": 738.953125,
+          "tcp://127.0.0.1:44365": 754.76953125,
+          "tcp://127.0.0.1:44651": 743.40625,
+          "tcp://127.0.0.1:45717": 759.34375,
+          "tcp://127.0.0.1:46211": 391.67578125,
+          "tcp://127.0.0.1:46743": 514.1015625
         }
       }
     }
@@ -1951,5 +1137,5 @@
   "variant_label": "r9i1p1f1",
   "model": "ACCESS-ESM1.6",
   "source_location": "incoming",
-  "ingested_at": "2026-12-08T03:45:13+00:00"
+  "ingested_at": "2026-12-09T00:55:42+00:00"
 }
